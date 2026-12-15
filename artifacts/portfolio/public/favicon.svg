@@ -1,3 +1,5 @@
 <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="180" height="180" rx="36" fill="#FF3C00"/>
+<rect width="180" height="180" rx="36" fill="#050505"/>
+<rect x="14" y="14" width="152" height="152" rx="28" stroke="#00ff88" stroke-width="6" fill="none"/>
+<text x="90" y="125" font-family="monospace" font-size="96" font-weight="bold" fill="#00ff88" text-anchor="middle">P</text>
 </svg>

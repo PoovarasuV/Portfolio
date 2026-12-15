@@ -5,29 +5,6 @@ import ParticleBackground from '@/components/ParticleBackground';
 import GlitchText from '@/components/GlitchText';
 import Typewriter from '@/components/Typewriter';
 
-const salesImages = [
-  "/sales-1.png",
-  "/sales-2.png",
-  "/sales-3.png",
-  "/sales-4.png",
-  "/sales-5.png",
-  "/sales-6.png",
-];
-
-const fitaiImages = [
-  "/fitai-1.png",
-  "/fitai-2.png",
-];
-
-const docImages = [
-  "/doc-1.png",
-  "/doc-2.png",
-  "/doc-3.png",
-  "/doc-4.png",
-  "/doc-5.png",
-  "/doc-6.png",
-];
-
 const constImages = [
   "/const-1.png",
   "/const-2.png",
@@ -65,28 +42,27 @@ const Home = () => {
 
   const projects = [
     {
-      title: "AI Sales Assistant for Retail",
-      stack: ["Python", "AWS", "LLM Workflows"],
+      title: "PromptLab AI – LLM Prompt Engineering & Evaluation Platform",
+      stack: ["Python", "Ollama", "Llama / Qwen", "Pandas", "Pydantic", "SQLite"],
       color: "border-primary",
       glow: "neon-border-green",
-      images: salesImages,
+      github: "https://github.com/PoovarasuV/Seconds-AI",
       desc: [
-        "AI-based sales assistant for automating customer queries and improving product suggestions.",
-        "Prompt-driven workflows for personalized interactions and structured response generation.",
-        "REST APIs and AWS automation workflows for lead handling.",
-        "Reporting dashboards for customer behavior analysis."
+        "Engineered an LLM platform using Python and Ollama to design, test, and optimize prompts across Llama and Qwen models.",
+        "Implemented prompt ablation experiments across temperature, top-p, top-k, seed, and token configurations to evaluate performance.",
+        "Built an evaluation pipeline with Pandas, Pydantic, and SQLite for JSON validity, matching, and tracking."
       ]
     },
     {
-      title: "AI Customer Engagement System",
-      stack: ["Prompt Engineering", "Generative AI"],
+      title: "SECONDS – AI-Powered Application Development Platform",
+      stack: ["LLM Orchestration", "OpenHands", "Monaco Editor", "AI Debugging"],
       color: "border-secondary",
       glow: "neon-border-cyan",
-      images: fitaiImages,
+      github: "https://github.com/PoovarasuV/Seconds-AI",
       desc: [
-        "AI-powered customer engagement platform for lead conversion and retention.",
-        "Automated workflows for inquiry handling, personalized recommendations, and follow-ups.",
-        "Prompt-based AI interactions and structured outputs for business operations."
+        "Built an AI-based development platform using LLM orchestration and OpenHands to generate applications from user instructions.",
+        "Integrated Monaco Editor, AI debugging, and terminal with real-time code editing, file management, and application preview.",
+        "Implemented automated build execution, application testing, and ZIP exports, validating functionality across five application types."
       ]
     },
     {
@@ -103,15 +79,15 @@ const Home = () => {
       ]
     },
     {
-      title: "AI Document Intelligence System",
-      stack: ["Python", "LLM", "Vector DB"],
+      title: "ORBIT – Multi-Agent AI Research & Reasoning Assistant",
+      stack: ["Python", "LangGraph", "Ollama", "FastAPI", "SQLite"],
       color: "border-primary",
       glow: "neon-border-green",
-      images: docImages,
+      github: "https://github.com/PoovarasuV/ORBIT---AI-powered-Multi-Agent-Research-Assistant",
       desc: [
-        "Built a RAG (Retrieval-Augmented Generation) pipeline for document Q&A.",
-        "Chunking strategies, embeddings, and semantic search over company knowledge bases.",
-        "Used for automated report generation and structured data extraction."
+        "Developed an AI research assistant using Python, LangGraph, and Ollama to automate complex research and reasoning tasks.",
+        "Built a five-agent architecture for parallel research, reasoning, verification, and answer synthesis using LangGraph.",
+        "Integrated DuckDuckGo Search, FastAPI, and SQLite for web research, workflow management, and query history."
       ]
     }
   ];
@@ -224,9 +200,9 @@ const Home = () => {
           <motion.div variants={itemVariants} className="bg-card/50 backdrop-blur-md border border-white/10 p-8 md:p-12 relative overflow-hidden group">
             <div className="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-secondary to-transparent group-hover:h-[120%] transition-all duration-700"></div>
             <p className="text-xl leading-relaxed text-muted-foreground">
-              <strong className="text-white font-display">M.Tech (Integrated) Software Engineering</strong> student at VIT Vellore (2022–Present, CGPA: 7.78). 
-              Highly skilled in building <span className="text-primary font-bold">LLM-powered workflows</span>, automation solutions, and AI-assisted software development. 
-              I don't just write prompts; I engineer robust AI systems that solve complex, real-world operational challenges.
+              <strong className="text-white font-display">Final-Year Integrated M.Tech Software Engineering</strong> student at <strong className="text-white font-display">VIT Vellore (2022–2027)</strong> specializing in <span className="text-primary font-bold">Prompt Engineering, LLM Applications, and AI Agent Development</span>. 
+              Experienced in designing and optimizing prompts, building multi-agent AI systems, evaluating LLM outputs, and developing LLM-powered automation workflows. 
+              Skilled in <span className="text-primary font-bold">Python, LangGraph, Ollama, RAG, and LLM orchestration</span>, with hands-on experience transforming complex requirements into reliable, intelligent AI solutions.
             </p>
           </motion.div>
         </motion.section>
@@ -254,20 +230,22 @@ const Home = () => {
               
               <div className="flex flex-col md:flex-row md:items-center justify-between mb-6">
                 <div>
-                  <h3 className="text-2xl font-bold text-white font-display">AI & Analytics Intern</h3>
-                  <p className="text-primary text-lg mt-1">SV Builders, Vellore</p>
+                  <h3 className="text-2xl font-bold text-white font-display">Software Engineering & AI Intern</h3>
+                  <p className="text-primary text-lg mt-1">SV Builders · Vellore, Tamil Nadu</p>
                 </div>
                 <div className="font-mono text-muted-foreground mt-2 md:mt-0 px-3 py-1 border border-white/10 bg-black/50 text-sm">
-                  May 2025 – July 2025
+                  May 2025 – Aug 2025
                 </div>
               </div>
               
               <ul className="space-y-4 mt-6">
                 {[
-                  "Built a computer vision system (OpenCV/YOLO) to detect floor plans and estimate material requirements.",
-                  "Developed predictive models for project cost and duration estimation (Pandas, NumPy).",
-                  "Built vision AI to track brick usage and detect material theft on-site.",
-                  "Built LLM-assisted workflows and structured AI outputs for reporting and productivity."
+                  "Built a multi-project construction management SaaS platform for project tracking, site operations, and workforce management.",
+                  "Engineered labor management and payroll modules for attendance tracking, wage calculations, advances, and weekly settlements.",
+                  "Built client-facing dashboards for real-time project progress, schedules, site photographs, and drawing document management.",
+                  "Implemented material procurement and inventory workflows with vendor management, stock tracking, and purchase monitoring.",
+                  "Integrated LLM-powered AI workflows for construction scheduling assistance, project analysis, and automated recommendations.",
+                  "Developed tile layout optimization algorithms to minimize material wastage, cutting requirements, and overall construction costs."
                 ].map((item, i) => (
                   <li key={i} className="flex items-start text-muted-foreground">
                     <span className="text-primary mr-3 mt-1">▹</span>
@@ -323,6 +301,17 @@ const Home = () => {
                     </li>
                   ))}
                 </ul>
+
+                {'github' in project && project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-flex items-center gap-2 text-sm font-mono text-primary hover:text-white transition-colors"
+                  >
+                    <FaGithub /> View on GitHub
+                  </a>
+                )}
 
                 {'images' in project && project.images && (
                   <div className="mt-6">
@@ -441,6 +430,20 @@ const Home = () => {
                   "Customized e-learning platform with course catalog and student dashboard.",
                   "Instructor profiles, video lesson previews, and enrollment flows.",
                   "Scalable UI designed for growing course libraries.",
+                ]
+              },
+              {
+                client: "AVRO",
+                type: "E-Commerce Application — Wear Beyond",
+                color: "border-primary",
+                textColor: "text-primary",
+                icon: "",
+                tags: ["React.js", "TypeScript", "Vite", "Tailwind CSS"],
+                images: ["/avro-1.png","/avro-2.png","/avro-3.png","/avro-4.png","/avro-5.png"],
+                points: [
+                  "Built and deployed an e-commerce application supporting product browsing, filtering, and online shopping.",
+                  "Developed reusable React.js components and responsive user interfaces using TypeScript, Vite, and Tailwind CSS.",
+                  "Implemented product catalog, category navigation, and shopping workflows to support application functionality and user experience.",
                 ]
               },
             ].map((project, idx) => (
