@@ -509,6 +509,64 @@ const Home = () => {
           </motion.div>
         </motion.section>
 
+        {/* TESTIMONIALS SECTION */}
+        <motion.section
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-100px" }}
+          variants={containerVariants}
+          className="py-24 border-t border-white/10"
+        >
+          <motion.h2 variants={itemVariants} className="text-3xl md:text-4xl font-display font-bold mb-12 flex items-center">
+            <span className="text-accent mr-4">05.</span>
+            <span className="neon-text-purple">Client_Feedback</span> (Testimonials)
+          </motion.h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              {
+                name: "SV Builders",
+                role: "Construction Management SaaS",
+                color: "border-primary",
+                textColor: "text-primary",
+                image: "/testimonial-1.png",
+                quote: "Poovarasu engineered our SaaS platform end-to-end — project tracking, payroll, and client dashboards. Our team uses it daily, and the LLM-powered features genuinely save us hours every week."
+              },
+              {
+                name: "Dr. Sushma Dental Clinic",
+                role: "Healthcare Website",
+                color: "border-secondary",
+                textColor: "text-secondary",
+                image: "/testimonial-2.png",
+                quote: "The clinic website he built is clean, professional, and exactly what we wanted. Appointment booking works smoothly and patients love how easy it is to browse our treatments."
+              },
+              {
+                name: "AVRO",
+                role: "E-Commerce — Wear Beyond",
+                color: "border-accent",
+                textColor: "text-accent",
+                image: "/testimonial-3.png",
+                quote: "From product catalog to checkout, the e-commerce experience feels premium. Fast, responsive, and built with real attention to detail — our customers noticed immediately."
+              },
+            ].map((t, idx) => (
+              <motion.div
+                key={idx}
+                variants={itemVariants}
+                className={`group relative bg-card border ${t.color}/30 p-8 flex flex-col items-center text-center transition-all duration-500 hover:-translate-y-2 hover:${t.color}/60`}
+              >
+                <div className={`w-24 h-24 rounded-full overflow-hidden border-2 ${t.color}/60 mb-5 shadow-[0_0_20px_rgba(0,0,0,0.5)]`}>
+                  <img src={t.image} alt={t.name} className="w-full h-full object-cover" />
+                </div>
+                <h3 className="text-xl font-bold font-display text-white mb-1">{t.name}</h3>
+                <p className={`text-xs font-mono uppercase tracking-widest ${t.textColor} mb-4`}>{t.role}</p>
+                <p className="text-sm text-muted-foreground leading-relaxed italic">
+                  "{t.quote}"
+                </p>
+              </motion.div>
+            ))}
+          </div>
+        </motion.section>
+
         {/* NETWORK SECURITY PROJECTS SECTION */}
         <motion.section
           initial="hidden"
@@ -518,7 +576,7 @@ const Home = () => {
           className="py-24 border-t border-white/10"
         >
           <motion.h2 variants={itemVariants} className="text-3xl md:text-4xl font-display font-bold mb-12 flex items-center">
-            <span className="text-primary mr-4">05.</span>
+            <span className="text-primary mr-4">06.</span>
             <span className="neon-text-green">Network_Security_Audit</span> (Security Projects)
           </motion.h2>
 
@@ -686,7 +744,7 @@ const Home = () => {
           className="py-24 border-t border-white/10"
         >
           <motion.h2 variants={itemVariants} className="text-3xl md:text-4xl font-display font-bold mb-12 flex items-center">
-            <span className="text-primary mr-4">06.</span>
+            <span className="text-primary mr-4">07.</span>
             <span className="neon-text-green">Core_Capabilities</span> (Skills)
           </motion.h2>
 
