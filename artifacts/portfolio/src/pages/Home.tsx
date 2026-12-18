@@ -41,6 +41,7 @@ const Home = () => {
     }
   };
 
+  
   const projects = [
     {
       title: "PromptLab AI – LLM Prompt Engineering & Evaluation Platform",
@@ -55,6 +56,18 @@ const Home = () => {
       ]
     },
     {
+      title: "MyBuild AI – AI-Powered Construction Assistant",
+      stack: ["Python", "FastAPI", "Next.js", "RAG", "LLMs", "Authentication", "PostgreSQL"],
+      color: "border-primary",
+      glow: "neon-border-green",
+      github: "https://github.com/PoovarasuV/MyBuild-AI",
+      desc: [
+      "Built an AI-powered construction assistant using Python, FastAPI, Next.js, and RAG to provide project-aware guidance to building owners.",
+    "Developed document analysis capabilities for BOQs, quotations, invoices, and agreements to identify cost discrepancies, track expenses, and support informed decisions.",
+    "Implemented multi-user project management with authentication, expense management, and subscription-based usage controls."
+  ]
+},
+    {
       title: "SECONDS – AI-Powered Application Development Platform",
       stack: ["LLM Orchestration", "OpenHands", "Monaco Editor", "AI Debugging"],
       color: "border-secondary",
@@ -66,6 +79,18 @@ const Home = () => {
         "Implemented automated build execution, application testing, and ZIP exports, validating functionality across five application types."
       ]
     },
+    {
+      title: "HelpMate AI – Enterprise HR & IT Helpdesk Agent",
+      stack: ["Python", "FastAPI", "React", "LangGraph", "RAG", "ChromaDB", "MCP", "JWT"],
+      color: "border-primary",
+      glow: "neon-border-green",
+      github: "https://github.com/PoovarasuV/AI-Agent",
+      desc: [
+        "Developed an enterprise AI-powered HR and IT helpdesk using Python, FastAPI, React, and LangGraph, integrating intelligent AI workflows and REST APIs.",
+    "Implemented RAG-based policy retrieval using ChromaDB and MCP tools for employee data access and automated HR/IT support operations.",
+    "Implemented JWT authentication, role-based access control, Argon2 password hashing, and audit logging to ensure secure data handling."
+  ]
+},
     {
       title: "Construction Delay Root Cause Analyzer",
       stack: ["Python", "Spark", "Hadoop", "Random Forest", "Streamlit"],
