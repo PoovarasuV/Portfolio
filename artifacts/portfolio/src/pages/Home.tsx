@@ -48,7 +48,7 @@ const Home = () => {
       stack: ["Python", "Ollama", "Llama / Qwen", "Pandas", "Pydantic", "SQLite"],
       color: "border-primary",
       glow: "neon-border-green",
-      github: "https://github.com/PoovarasuV/Seconds-AI",
+      github: "https://github.com/PoovarasuV/PromptLab_AI",
       desc: [
         "Engineered an LLM platform using Python and Ollama to design, test, and optimize prompts across Llama and Qwen models.",
         "Implemented prompt ablation experiments across temperature, top-p, top-k, seed, and token configurations to evaluate performance.",
