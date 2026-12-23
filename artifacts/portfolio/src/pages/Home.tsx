@@ -79,6 +79,20 @@ const Home = () => {
         "Implemented automated build execution, application testing, and ZIP exports, validating functionality across five application types."
       ]
     },
+
+    {
+      title: "BuildPAT AI – AI-Powered Construction Management Platform",
+      stack: ["Python", "FastAPI", "React", "LangGraph", "RAG", "ChromaDB", "MCP", "JWT"],
+      color: "border-primary",
+      glow: "neon-border-purple",
+      github: "https://github.com/PoovarasuV/BuildPAT",
+      desc: [
+        "Developed a homeowner-first AI construction management platform using Python, FastAPI, Next.js, React, and SQLite.
+"Integrated Ollama and Qwen3 8B for conversational AI, voice interactions, and bilingual support in English and Tamil.
+"Built modules for cost analysis, milestone tracking, material intelligence, and document processing, including BOQ tracking
+  ]
+},
+
     {
       title: "HelpMate AI – Enterprise HR & IT Helpdesk Agent",
       stack: ["Python", "FastAPI", "React", "LangGraph", "RAG", "ChromaDB", "MCP", "JWT"],
