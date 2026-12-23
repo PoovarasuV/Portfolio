@@ -87,9 +87,9 @@ const Home = () => {
       glow: "neon-border-purple",
       github: "https://github.com/PoovarasuV/BuildPAT",
       desc: [
-        "Developed a homeowner-first AI construction management platform using Python, FastAPI, Next.js, React, and SQLite.
-"Integrated Ollama and Qwen3 8B for conversational AI, voice interactions, and bilingual support in English and Tamil.
-"Built modules for cost analysis, milestone tracking, material intelligence, and document processing, including BOQ tracking
+        "Developed a homeowner-first AI construction management platform using Python, FastAPI, Next.js, React, and SQLite.",
+"Integrated Ollama and Qwen3 8B for conversational AI, voice interactions, and bilingual support in English and Tamil.",
+"Built modules for cost analysis, milestone tracking, material intelligence, and document processing, including BOQ tracking."
   ]
 },
 
